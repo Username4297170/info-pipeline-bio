@@ -1,0 +1,19 @@
+# Pipeline Bio
+
+> Australia's platform for scientific sourcing. Pipeline Bio is an Australia-focused
+> discovery and engagement platform that helps biotechnology, pharmaceutical, medtech,
+> and research teams find and engage external scientific Service Providers, drawing on
+> a structured Directory of 258+ Australian Providers organised by a Capability Taxonomy.
+
+## Overview
+- [Pipeline Bio overview](https://info.pipelinebio.com/): About the Platform, membership plans (Lite free, Standard A$49/mo, Pro A$79/mo), features, and the Australian life-sciences ecosystem.
+
+## Platform
+- [Home](https://www.pipelinebio.com/): The full Platform.
+- [Pricing](https://www.pipelinebio.com/pricing): Current membership pricing and sign-up.
+- [Resources](https://www.pipelinebio.com/resources): Guides and articles.
+- [Ecosystem Report (July 2026)](https://www.pipelinebio.com/resources/ecosystem-report/australia/2026-july): Analysis of 258 Providers and 5,944 fee-for-service capabilities.
+
+## Notes
+- Operated by Pipeline Bio Pty Ltd (Australia). Co-founders: Nenad Sejic, James Cooney.
+- Only Australian organisations list as Service Providers; Customers may be based anywhere.
